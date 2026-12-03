@@ -1059,6 +1059,13 @@ function toast(msg){
 /* ============================================================
    UNLOCK + COURSE HANDOFF
    ============================================================ */
+function enterCourse(){
+  SFX.whoosh();
+  document.body.classList.add('in-course');
+  $('#hud').classList.add('on');$('#dock').classList.add('on');
+  render();
+  scrollTo(0,0);
+}
 function exitCourse(e){
   if(e)e.preventDefault();
   SFX.close();
